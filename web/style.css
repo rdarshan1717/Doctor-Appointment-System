@@ -1,0 +1,84 @@
+*{
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+}
+::-webkit-scrollbar {
+    display: none;
+}
+body{
+    background: #111;
+    color: #ddd;
+    font-family: "Segoe UI";
+}
+
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 30px 40px;
+    background: #333;
+}
+
+nav a{
+    background: #3a3;
+    padding: 10px 30px;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 30px; 
+}
+.container{
+    display: flex;
+    width: 100vw;
+    height: 80vh;
+    margin-top: 50px;
+}
+
+.container .left{
+    flex: 1;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.container .left img{
+    position: absolute;
+    height: 600px;
+    bottom: 0;
+    filter: drop-shadow(0 0 20px rgba(123, 112, 112, 0.533));
+}
+
+.container .right{
+    height: 100%;
+    flex: 1;
+    display: flex;
+    gap: 20px;
+    flex-direction: column;
+    align-items: end;
+    filter: drop-shadow(0 0 10px rgba(51, 38, 38, 0.533));
+}
+
+.container .right *{
+    margin-right: 60px;
+}
+
+.container .right h1{
+    font-size: 50px;
+    margin-top: 50px;
+}
+
+.container .right .degree{
+    font-size: 30px;
+}
+
+.container .right a{
+    font-size: 20px;
+    margin-top: 30px;
+    color: #fff;
+    background: #3a3;
+    padding: 20px 30px;
+    border-radius: 50px;
+    font-weight: 700;
+    text-decoration: none;
+}
